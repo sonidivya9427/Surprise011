@@ -1,0 +1,43 @@
+ <!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Surprise 🎁</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page1">
+
+  <h2>🎁 Aapke liye ek surprise hai 🎁</h2>
+  <p>🎂 Cake par click karo 🎂</p>
+
+  <img src="cake.jpeg" class="cake" onclick="goToBirthday()">
+
+  <!-- SURPRISE -->
+  <div id="surprise" class="hidden">
+    <h2>🎉 Happy Birthday Mere Bhai 🎉</h2>
+
+    <!-- 3 IMAGES -->
+    <div class="img-box">
+      <img src="img1.jpeg" class="bhai-img delay1">
+      <img src="img2.jpeg" class="bhai-img delay2">
+      <img src="img3.jpeg" class="bhai-img delay3">
+    </div>
+
+    <p class="msg">
+      Hamesha khush reh ❤️<br>
+      Bhagwan tujhe har khushi de 🎁<br>
+      Love you bhai 😘
+    </p>
+
+    <audio id="song">
+      <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="balloons"></div>
+    <div id="confetti"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
